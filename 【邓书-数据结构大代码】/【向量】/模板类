@@ -1,0 +1,7 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+cout << " I AM KIMCENLIE "<<'\n';
+return 0;
+}
